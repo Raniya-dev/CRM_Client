@@ -1,20 +1,137 @@
-<<<<<<< HEAD
-# React + Vite
+# CRM Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Customer Relationship Management (CRM) web application built using React and Tailwind CSS. The application allows authenticated users to manage customer information through a clean and responsive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* User Authentication
+* Protected Routes
+* Dashboard
+* Customer Statistics
+* Add Customer
+* View Customer Details
+* Edit Customer
+* Delete Customer
+* Responsive UI
+* Search Customers
+* Status Management
+* JWT Authentication
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# CRM_Client
->>>>>>> a831fd7c9720d95c854c2c87927dca758b989e5a
+* React
+* React Router DOM
+* Axios
+* Tailwind CSS
+* Lucide React
+
+---
+
+## Folder Structure
+
+```
+frontend
+│
+├── src
+│   ├── api
+│   ├── auth
+│   ├── component
+│   ├── layout
+│   ├── assets
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── public
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Navigate to frontend
+
+```bash
+cd frontend
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Application runs on
+
+```
+http://localhost:5173
+```
+
+---
+
+## Application Pages
+
+* Login
+* Signup
+* Dashboard
+* Add Customer
+* Customer Details
+* Edit Customer
+
+---
+
+## Main Features
+
+### Authentication
+
+* User Signup
+* User Login
+* JWT Token Storage
+* Protected Routes
+
+### Customer Management
+
+* Create Customer
+* View Customer
+* Update Customer
+* Delete Customer
+
+### Dashboard
+
+* Total Customers
+* Active Customers
+* Lead Customers
+* Inactive Customers
+
+
+---
+
+## Future Improvements
+
+* Dark Mode
+* Customer Profile Images
+* Pagination
+* Export Customer Data
+* Dashboard Charts
+* Notifications
+* Email Integration
+
+
+
